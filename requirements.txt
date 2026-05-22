@@ -1,0 +1,6 @@
+﻿streamlit
+pandas
+openpyxl
+requests
+fpdf2
+python-dotenv
